@@ -1,9 +1,12 @@
 ## Missing functionality
-* updateinfo support (package info).
-* changelog support (package info).
-* package requirement support (package info).
-* package tag support.
-* history search.
+* package info
+ * updateinfo support
+ * changelog support
+ * package requirement support
+ * package tag support.
+* history
+ * search
+ * undo/redo
 
 ## Improvenments
 * Better cleanup when something breaks, make sure all background services is closed.
