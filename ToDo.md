@@ -15,6 +15,11 @@
 * Tooltip on package info buttons.
 * Option for metadata refresh on launch (maybe minimum time between refresh)
 * Option for auto search (on/off, periode of time before auto search is performed)
+* Better Progress.
+ * Download progress should show how many files download
+ * Download progress should show KB/MB not bytes
+ * Applying transaction should show what is going on (install, cleanup etc)
+
 
 ## Known bugs
 
