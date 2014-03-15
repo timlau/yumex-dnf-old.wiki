@@ -2,8 +2,8 @@
 
 ## Missing functionality
 * Package info
- * Updateinfo support [missing dnf support](https://bugzilla.redhat.com/show_bug.cgi?id=850912)
- * Changelog support [missing dnf support](https://bugzilla.redhat.com/show_bug.cgi?id=1066867)
+ * Updateinfo support ([missing dnf support](https://bugzilla.redhat.com/show_bug.cgi?id=850912))
+ * Changelog support ([missing dnf support](https://bugzilla.redhat.com/show_bug.cgi?id=1066867))
  * Package requirement support
  * Package tag support.
 * History
