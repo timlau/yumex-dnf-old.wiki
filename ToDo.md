@@ -9,6 +9,7 @@
 * History
  * Search
  * Undo and redo
+* GPG Key import handling
 
 ## Improvenments
 * Better cleanup when something breaks, make sure all background services is closed. **(DONE)**
@@ -17,7 +18,7 @@
 * Option for auto search (on/off, periode of time before auto search is performed)
 * Better Progress.
  * Download progress should show how many files download
- * Download progress should show KB/MB not bytes
+ * Download progress should show KB/MB not bytes **(DONE)**
  * Applying transaction should show what is going on (install, cleanup etc)
 
 
