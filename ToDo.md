@@ -1,7 +1,9 @@
+[RHBZ DNF Tracker bug](https://bugzilla.redhat.com/showdependencytree.cgi?id=1066869&hide_resolved=1)
+
 ## Missing functionality
 * Package info
- * Updateinfo support
- * Changelog support
+ * Updateinfo support [missing dnf support](https://bugzilla.redhat.com/show_bug.cgi?id=850912)
+ * Changelog support [missing dnf support](https://bugzilla.redhat.com/show_bug.cgi?id=1066867)
  * Package requirement support
  * Package tag support.
 * History
@@ -17,7 +19,3 @@
 ## Known bugs
 
 ## Ideas
-
-
-## Tracker Bug
-https://bugzilla.redhat.com/show_bug.cgi?id=1066869
