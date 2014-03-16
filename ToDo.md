@@ -12,14 +12,14 @@
 * GPG Key import handling
 
 ## Improvenments
-* Better cleanup when something breaks, make sure all background services is closed. **(DONE)**
+* Better cleanup when something breaks, make sure all background services is closed. 
 * Tooltip on package info buttons.
 * Option for metadata refresh on launch (maybe minimum time between refresh)
 * Option for auto search (on/off, periode of time before auto search is performed)
 * Better Progress.
  * Download progress should show how many files downloaded
  * Download progress should show KB/MB not bytes **(DONE)**
- * Applying transaction should show what is going on (install, cleanup etc)
+ * Applying transaction should show what is going on (install, cleanup etc) **(DONE)**
 
 
 ## Known bugs
