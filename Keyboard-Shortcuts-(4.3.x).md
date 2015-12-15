@@ -5,8 +5,5 @@
  * **Ctrl - Q** : Quit
  * **F1** : Open online documentation 
  * **Ctrl - Return** : Open Preferences
- * **Alt - N** : Toggle **Newest Only** option
- * **Alt - E** : Toggle **Erase Unused Requirement** option
- * **Alt - C** : Toggle **Cleanup old instonly packages** option
  * **Alt - A** : Apply pending actions
  
