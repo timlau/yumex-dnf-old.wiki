@@ -6,4 +6,4 @@
  * **F1** : Open online documentation 
  * **Ctrl - Return** : Open Preferences
  * **Alt - A** : Apply pending actions
- 
+ * **Alt - X** : Open extra filters
