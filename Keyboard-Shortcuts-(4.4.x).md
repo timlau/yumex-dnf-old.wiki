@@ -6,11 +6,11 @@
   * Users might want to search text in package descriptions with **Ctrl - F**. How about that? **Ctrl - Shift - F**, or add another option to search options button (popover)?
  * **Ctrl - Q** : Quit
  * **F1** : Open online documentation 
- * **Ctrl - Return** : Open Preferences
+ * **Alt - Return** : Open Preferences
  * **Alt - A** : Apply pending actions
  * **Alt - X** : Open extra filters
 ### GtkShortcutsWindow
 
 ![Page1](https://i.ibb.co/XWtr5g5/yumex-shortcuts-page1.png)
 
-![Page2](https://i.ibb.co/qmLcydc/yumex-shortcuts-page2.png)
+![Page2](https://i.ibb.co/j4FZWxp/yumex-shortcuts-page2.png)
