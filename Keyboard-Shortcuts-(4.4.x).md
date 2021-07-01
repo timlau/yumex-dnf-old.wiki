@@ -9,3 +9,6 @@
  * **Ctrl - Return** : Open Preferences
  * **Alt - A** : Apply pending actions
  * **Alt - X** : Open extra filters
+### GtkShortcutsWindow
+![](https://ibb.co/cbwD1bZ)
+![](https://ibb.co/BTHQztQ)
