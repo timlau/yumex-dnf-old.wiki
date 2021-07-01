@@ -11,6 +11,4 @@
  * **Alt - X** : Open extra filters
 ### GtkShortcutsWindow
 
-![Page1](https://i.ibb.co/XWtr5g5/yumex-shortcuts-page1.png)
-
-![Page2](https://i.ibb.co/j4FZWxp/yumex-shortcuts-page2.png)
+![shortcuts](https://i.ibb.co/Ss3kffv/yumex-shortcuts.png)
