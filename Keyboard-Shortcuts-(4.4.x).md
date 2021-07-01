@@ -10,5 +10,7 @@
  * **Alt - A** : Apply pending actions
  * **Alt - X** : Open extra filters
 ### GtkShortcutsWindow
-![](https://ibb.co/cbwD1bZ)
-![](https://ibb.co/BTHQztQ)
+
+![Page1](https://i.ibb.co/bHFzPHC/yumex-shortcuts-page1.png)
+
+![Page2](https://i.ibb.co/qmLcydc/yumex-shortcuts-page2.png)
